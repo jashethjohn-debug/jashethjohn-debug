@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 310" role="img" aria-labelledby="title desc">
+<title id="title">Bharathi Raj — Developer portfolio</title>
+<desc id="desc">B.Tech Information Technology student, building explainable AI and learning cloud and cybersecurity.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#0B1426"/><stop offset="1" stop-color="#102E43"/></linearGradient>
+  <linearGradient id="accent" x1="0" x2="1"><stop stop-color="#5EDDD0"/><stop offset="1" stop-color="#79A6FF"/></linearGradient>
+  <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#8BB9E1" stroke-opacity=".075"/></pattern>
+</defs>
+<rect width="1200" height="310" rx="22" fill="url(#bg)"/>
+<rect width="1200" height="310" rx="22" fill="url(#grid)"/>
+<path d="M60 49h86" stroke="url(#accent)" stroke-width="4" stroke-linecap="round"/>
+<g font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif">
+ <text x="60" y="87" fill="#8FC8D3" font-size="15" font-weight="600" letter-spacing="3">DEVELOPER PORTFOLIO</text>
+ <text x="57" y="158" fill="#F3F8FF" font-size="65" font-weight="750" letter-spacing="-2">Bharathi Raj</text>
+ <text x="60" y="200" fill="#D0E0EF" font-size="23" font-weight="500">B.Tech IT  •  Aspiring AI Engineer</text>
+ <text x="60" y="250" fill="#83A5BB" font-size="18">Explainable AI  /  Full stack  /  Cloud &amp; cybersecurity</text>
+</g>
+<g fill="none" stroke="#6CD8D3" stroke-opacity=".40" stroke-width="2">
+ <path d="M835 76L922 38 1031 90 1112 42M835 76L894 157 1031 90 1100 201M922 38L894 157 969 239 1100 201M835 76L809 211 894 157M809 211L969 239 1031 90M1100 201L1125 267 969 239"/>
+</g>
+<g fill="#142F40" stroke="#75DBD6" stroke-width="2"><circle cx="835" cy="76" r="10"/><circle cx="922" cy="38" r="7"/><circle cx="1031" cy="90" r="16"/><circle cx="1112" cy="42" r="6"/><circle cx="894" cy="157" r="20"/><circle cx="809" cy="211" r="8"/><circle cx="969" cy="239" r="12"/><circle cx="1100" cy="201" r="14"/><circle cx="1125" cy="267" r="6"/></g>
+<circle cx="894" cy="157" r="7" fill="#5EDDD0"/><circle cx="1031" cy="90" r="5" fill="#79A6FF"/><circle cx="1100" cy="201" r="5" fill="#5EDDD0"/>
+</svg>
